@@ -1,0 +1,14 @@
+Origin: DevCheck iOS Repo
+Label: DevCheck iOS
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Official Cydia/Sileo repository for DevCheck for iOS/iPadOS
+MD5Sum:
+ 43b7666f2fe6591954ebb7a7abc2de43 584 Packages
+ b90004b1639927c4f025e3c3348e75ce 431 Packages.gz
+SHA256:
+ 51ad74d9b19a1abc2a265ec9188a923964011d841f70af79ef9719b1134c9bd6 584 Packages
+ db3fccd84aafdb6b718e005cf13945dfcd1c97a58e7f257165db096ef4436661 431 Packages.gz

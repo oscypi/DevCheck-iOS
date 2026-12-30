@@ -1,0 +1,15 @@
+Package: pl.devcheck.ipad
+Name: DevCheck for iOS
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: oscypi
+Author: oscypi
+Section: Utilities
+Filename: debs/pl.devcheck.ipad_1.0.0_iphoneos-arm.deb
+Size: 348978
+MD5sum: 01d0884af0524e52db0779e9168effde
+SHA1: c289ea3dd26fc184172120796f13fe2038f8a590
+SHA256: 517a03be8ee6c93f29929c40d7112c2a3ed6543df315d9fba605cec6a1ff59d2
+Description: Complete hardware, system, battery, thermal, network, process, benchmark & jailbreak diagnostics (universal armv7 + arm64, iOS 8-16+, 6 languages).
+Homepage: https://github.com/oscypi/DevCheck-iOS
+

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevCheck for iOS — Cydia / Sileo Repo</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0e1218; color: #f1f5f9; display: flex; justify-content: center; padding: 32px 16px; }
+    .card { max-width: 620px; width: 100%; background: #1a212d; border: 1px solid #2e3a4e; border-radius: 16px; padding: 28px; box-shadow: 0 12px 32px rgba(0,0,0,0.45); }
+    .top { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+    .top img { width: 64px; height: 64px; border-radius: 14px; border: 1px solid #2e3a4e; }
+    h1 { margin: 0; font-size: 24px; color: #38bdf8; }
+    .sub { color: #94a3b8; font-size: 14px; margin-top: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 20px 0; }
+    a.btn { display: block; text-align: center; padding: 12px 14px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 14px; border: 1px solid #2e3a4e; background: #202938; color: #f1f5f9; }
+    a.btn.primary { border-color: #38bdf8; color: #38bdf8; }
+    a.btn.green { border-color: #34d399; color: #34d399; }
+    code { display: block; background: #0a0d12; padding: 12px; border-radius: 8px; border: 1px solid #2e3a4e; color: #34d399; font-size: 13px; overflow-x: auto; }
+    ul { color: #cbd5e1; line-height: 1.6; padding-left: 20px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="top">
+      <img src="CydiaIcon.png" alt="DevCheck">
+      <div>
+        <h1>DevCheck for iOS / iPadOS</h1>
+        <div class="sub">Universal armv7 + arm64 • iOS 8.0–16+ • 6 Languages</div>
+      </div>
+    </div>
+    <p>Complete hardware, system, battery (IOKit), thermal sensors, network/ping, root process manager, benchmarks, and jailbreak diagnostics for iPhone &amp; iPad.</p>
+    <code>https://oscypi.github.io/DevCheck-iOS/</code>
+    <div class="grid">
+      <a class="btn primary" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://oscypi.github.io/DevCheck-iOS/">Add to Cydia</a>
+      <a class="btn primary" href="sileo://source/https://oscypi.github.io/DevCheck-iOS/">Add to Sileo</a>
+      <a class="btn primary" href="zbra://sources/add/https://oscypi.github.io/DevCheck-iOS/">Add to Zebra</a>
+      <a class="btn green" href="https://github.com/oscypi/DevCheck-iOS/releases/latest">Download .IPA / .DEB</a>
+      <a class="btn" href="https://github.com/oscypi/DevCheck-iOS">GitHub Source</a>
+    </div>
+    <ul>
+      <li>Live CPU, RAM (VM64), Battery (IOKit), Network RX/TX &amp; 17+ Thermal Sensors</li>
+      <li>Root Process Manager with accurate %CPU, arguments &amp; SIGTERM/SIGKILL</li>
+      <li>Jailbreak Tab: Root Terminal, Substrate Tweak Toggle, dpkg, NVRAM, LaunchDaemons</li>
+      <li>Hardware Tests &amp; Benchmarks: CPU, RAM, NAND, Screen, Multi-Touch, Audio/Mic VU, Camera</li>
+    </ul>
+  </div>
+</body>
+</html>

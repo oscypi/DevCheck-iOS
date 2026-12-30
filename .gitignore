@@ -1,0 +1,4 @@
+DevCheck.app/
+dist/
+*.o
+.DS_Store
